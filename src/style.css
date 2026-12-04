@@ -1,0 +1,4 @@
+body { margin: 0; font: 20px 'Segoe UI', sans-serif; text-align: center; }
+header { padding: 24px; color: white; }
+main { padding: 32px; }
+button { font: inherit; padding: 12px 24px; }
